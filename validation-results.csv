@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept the supplied dataset; identify all supplied asset IDs without missing asset IDs.,"Loaded 24 records; found 3 asset IDs: LAB-01, LAB-02, LAB-03; no missing asset values.",PASS,"Checked practice-data.csv row count, asset column nulls and distinct asset IDs."
+T02,Missing or empty input,Flag a record with a missing asset ID; do not silently treat it as a valid asset.,Missing asset value detected in a temporary test copy of the input.,PASS,Temporary test: set the first record's asset value to blank and checked for a missing value; original file was not changed.
+T03,Constraint violation,Flag an asset ID that is not present in the supplied asset list.,Unknown asset ID LAB-99 detected in a temporary synthetic test record.,PASS,Temporary synthetic test record used LAB-99; compared it with the asset IDs in practice-data.csv; original file was not changed.

@@ -1,0 +1,6 @@
+Original input: practice-data.csv (kept unchanged)
+Reference: data-dictionary.csv
+Working output: asset-register.csv
+Validation output: validation-results.csv
+Workflow: inspect inputs -> document assumptions -> summarize assets -> run 3 checks -> record evidence.
+Limitation: owner names are not present in supplied inputs; do not invent them.

@@ -1,0 +1,4 @@
+asset,owner,owner_status,event_count,services_observed,severity_values,event_types_observed,decisions_observed,source
+LAB-01,Not supplied in provided inputs,Owner details unavailable; confirmation required,8,"Consultation, Installation","high, low, medium","access_denied, configuration_change, login","allow, deny, review",practice-data.csv (fictional synthetic data)
+LAB-02,Not supplied in provided inputs,Owner details unavailable; confirmation required,10,"Consultation, Installation, Repair","high, low","access_denied, configuration_change, login","allow, deny, review",practice-data.csv (fictional synthetic data)
+LAB-03,Not supplied in provided inputs,Owner details unavailable; confirmation required,6,"Installation, Repair","high, low, medium","access_denied, configuration_change, login","allow, deny, review",practice-data.csv (fictional synthetic data)
